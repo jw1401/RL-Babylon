@@ -9,7 +9,7 @@
             "console": "integratedTerminal",
             "args": [
                 "--config_path",
-                "./ppo/configs/ppo_config_vec_single_env.json",
+                "./rl-trainers/ppo/configs/ppo_config_vec_single_env.json",
                 "--trainer",
                 "vector"
             ]
@@ -22,7 +22,7 @@
             "console": "integratedTerminal",
             "args": [
                 "--config_path",
-                "./PPO/Configs/ppo_config_vis_single_env.json",
+                "./rl-trainers/PPO/Configs/ppo_config_vis_single_env.json",
                 "--trainer",
                 "visual"
             ]
@@ -35,7 +35,7 @@
             "console": "integratedTerminal",
             "args": [
                 "--config_path",
-                "./ppo/configs/ppo_config_vec_multi_env.json",
+                "./rl-trainers/ppo/configs/ppo_config_vec_multi_env.json",
                 "--trainer",
                 "mult_env_vector"
             ]
@@ -48,7 +48,7 @@
             "console": "integratedTerminal",
             "args": [
                 "--config_path",
-                "./ppo/configs/ppo_config_vis_multi_env.json",
+                "./rl-trainers/ppo/configs/ppo_config_vis_multi_env.json",
                 "--trainer",
                 "mult_env_visual"
             ]
@@ -61,7 +61,7 @@
             "console": "integratedTerminal",
             "args": [
                 "--config_path",
-                "./PPO/Configs/ppo_config_vis_single_env.json",
+                "./rl-trainers/PPO/Configs/ppo_config_vis_single_env.json",
                 "--trainer",
                 "bc_vis"
             ]
@@ -74,7 +74,7 @@
             "console": "integratedTerminal",
             "args": [
                 "--config_path",
-                "./PPO/Configs/ppo_config_vec_single_env.json",
+                "./rl-trainers/PPO/Configs/ppo_config_vec_single_env.json",
                 "--trainer",
                 "bc_vec"
             ]

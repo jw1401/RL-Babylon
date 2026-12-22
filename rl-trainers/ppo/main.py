@@ -1,9 +1,4 @@
-import sys, pathlib, argparse, asyncio
-script_dir = pathlib.Path(__file__).parent      # Folder of this file
-root = script_dir.parent                        # Root of Project (one level up)
-sys.path.append(str(root / "src"))              # add src to sys-paths 
-sys.path.append(str(script_dir))                # add script-folder to sys-paths 
-
+import argparse, asyncio
 from utils import Logger, run_envs
 import trainers
 

@@ -27,3 +27,5 @@ http://localhost:5500/babylon-environments/Cube-Ball/Vector-Obs/Environment.html
 To train, start the appropriate Python trainer from `rl-trainers` after starting the static server. The browser environment communicates with the trainer using the project's WebSocket/BSON protocol. See the [Getting Started guide](../.docs/GETTING_STARTED.md) for trainer commands and compatibility details.
 
 When creating an environment, implement the scene setup and the reset/step behavior, and return data in the protocol format expected by the Python client. Existing pages and scripts in `babylon-environments/` and `lib/` are the practical references.
+
+Build Standalone Envs with esbuild to bunlde lib
